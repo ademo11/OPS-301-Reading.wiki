@@ -17,11 +17,14 @@
 # Common Ports
 
 # List and describe the ports used for the following:
-Telnet
-SSH- Port 22
-DNS- Port 53
-SMTP- Port 25
-HTTP-Port 80
-HTTPS- Port 443
-RDP- Port 3389
-Ping- Port 7
+# Telnet
+ # SSH- Port 22
+ # DNS- Port 53
+ # SMTP- Port 25
+ # HTTP-Port 80
+ # HTTPS- Port 443
+ # RDP- Port 3389
+ # Ping- Port 7
+
+# References
+<https://www.varonis.com/blog/port-scanning-techniques>
