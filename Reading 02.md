@@ -24,7 +24,7 @@
  # HTTP-Port 80
  # HTTPS- Port 443
  # RDP- Port 3389
- # Ping- Port 7
+ # Ping- Ping dont have no port on the ICMP
 
 # References
  # <https://www.varonis.com/blog/port-scanning-techniques>
