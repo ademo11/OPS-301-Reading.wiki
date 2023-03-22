@@ -14,7 +14,7 @@
 
 # What is RADIUS and what does it stand for? - Remote Authentication Dial In User Service (RADIUS)
 
-# Research: What encryption algorithms does RADIUS use? Extensible Authentication protocol (EAP)
+# Research: What encryption algorithms does RADIUS use? Domain level authentication  and Extensible Authentication protocol (EAP)
 
 # References
 <https://wiki.freeradius.org/guide/Concepts>
