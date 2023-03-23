@@ -2,7 +2,7 @@
  # Port mirroring, also known as SPAN or roving analysis, is a method of monitoring network traffic which forwards a copy of each incoming and/or outgoing packet from one (or several) port(s) (or VLAN) of a switch to another port where the analysis device is connected. Port mirroring can be managed locally or remotely. 
  # A network TAP (Terminal Access Point) is a hardware device which can passively capture traffic on a network. It is commonly used to monitor the traffic between two points in the network. If the network between these two points consists of a physical cable, a network TAP may be the best way to capture traffic.
 
-# What types of network devices can support network traffic mirroring? ports and ethernet repeaters (hub), physical cable,
+# What types of network devices can support network traffic mirroring? ports and ethernet repeaters (hub), physical cable, switches, routers
 
 # How can network traffic mirroring be used for network security? Port mirroring is the most commonly used solution for capturing traffic because it is inexpensive, flexible in terms of how much traffic can be captured at once, and remotely configurable. You can analysis traffic comming in and out. This will give you  retransmission rates, response times of all monitored ports.
 
