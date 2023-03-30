@@ -8,3 +8,6 @@
 
 
 # How can the acronym “LSDOU” help you figure out which policies are in effect? The order in which GPOs are processed affects what settings are applied to the computer and user. The order that GPOs are processed is known as LSDOU, which stands for local, site, domain, and organizational unit. The local computer policy is the first to be processed, followed by the site level to domain AD policies, then finally into organization units. If there happen to be conflicting policies in LSDOU, the last applied policies win out.
+
+# Reference
+<https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/>
